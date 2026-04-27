@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+*.pyc
+conta_simples.db
